@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="vi-vn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng ký thành viên</title>
+    <link rel="shortcut icon" type="image/vnd.microsoft.icon" href="data/images/favicon.ico">
+</head>
+<body>
+    <header>
+        <a href="trangchu.html">
+            <img src="data/images/logo.png" id="logo">
+        </a>
+        <nav>
+            <a href="trangchu.html">Trang Chủ</a>
+            <a href="gioithieu.html">Giới Thiệu</a>
+            <a href="sanpham.t.html">Sản Phẩm</a>
+            <a href="tintuc.html">Tin Tức</a>
+            <a href="dangnhap.html">Đăng Nhập</a>
+            <a href="dangky.html">Đăng ký</a>
+            <a href="lienhe.html">Liên Hệ</a>
+        </nav>
+    </header>
+    <main>
+        <form action="" method="post" enctype="multipart/form-data">
+            <fieldset>
+                    <legend><b>Đăng Ký</b></legend>
+                    <table>
+                        <tr>
+                            <td><label for="email"><b>Email</b></label></td>
+                            <td>
+                                <input id="email" type="text" placeholder="Vui lòng nhập email" name="memberType"required/>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><label for="psw"><b>Mật khẩu</b></label></td>
+                            <td>
+                                <input id="psw" type="password" placeholder="Vui lòng nhập mật khẩu" name="memberType"required/>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><label for="psw2"><b>Nhập lại mật khẩu</b></label></td>
+                            <td>
+                                <input id="psw2" type="password" placeholder="Vui lòng nhập mật khẩu" name="memberType" required/>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <b>Cấp độ thành viên</b>
+                            </td>
+                            <td>
+                                <input id="sil" type="radio"name="memberType">
+                                <label for="sil">Bạc</label>
+                                <input id="gol" type="radio"name="memberType">
+                                <label for="gol">Vàng</label>
+                                <input id="pla" type="radio"name="memberType">
+                                <label for="pla">Bạch kim</label>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><label for="avt"><b>Ảnh đại diện</b></label></td>
+                            <td><input id="avt" type="file" name="memberType"></td>
+                        </tr>
+                        <tr>
+                            <td colspan="2">
+                                <b>
+                                    Thông qua việc tạo tài khỏa, bản đồng ý với 
+                                    <a href="">Điều khoản và quyền riêng tư của chúng tôi</a>
+                                </b>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="2">
+                                <input type="reset" value="Hủy"/>
+                                <input type="submit" value="Đăng ký"/>
+                            </td>
+                        </tr>
+                    </table>
+            </fieldset>
+        </form>
+    </main>
+    <footer>
+        <a href="https://www.facebook.com" target="_blank">Facebook</a>
+        <a href="https://www.x.com" target="_blank">Twitter</a>
+        <a href="https://www.pinterest.com" target="_blank">Pinterest</a>
+        <a href="#logo">Về Đầu Trang</a>
+    </footer>
+</body>
+</html>
