@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="vi-vn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng ký thành viên</title>
+    <link rel="shortcut icon" type="image/vnd.microsoft.icon" href="data/images/favicon.ico">
+    <style>
+        
+        .row:after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+        .row{
+            font-weight: bold;
+            margin-top: 5px;
+        }
+        .col-25{
+            float: left;
+            width: 25%;
+        }
+        .col-75{
+            float: right;
+            width: 75%;
+        }
+        
+    </style>
+</head>
+<body>
+    <header>
+        <a href="trangchu.html">
+            <img src="data/images/logo.png" id="logo">
+        </a>
+        <nav>
+            <a href="trangchu.html">Trang Chủ</a>
+            <a href="gioithieu.html">Giới Thiệu</a>
+            <a href="sanpham.t.html">Sản Phẩm</a>
+            <a href="tintuc.html">Tin Tức</a>
+            <a href="dangnhap.html">Đăng Nhập</a>
+            <a href="dangky.html">Đăng ký</a>
+            <a href="lienhe.html">Liên Hệ</a>
+        </nav>
+    </header>
+    <main>
+        <form action="" method="post" enctype="multipart/form-data">
+            <fieldset>
+                <legend><b>Đăng Ký</b></legend>
+                <div class="row">
+                    <div class="col-25">
+                        <label for="email">Email</label>
+                    </div>
+                    <div class="col-75">
+                        <input id="email" type="text" placeholder="Vui lòng nhập email" required/>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-25">
+                        <label for="psw">Mật Khẩu</label>  
+                    </div>
+                    <div class="col-75">
+                        <input id="psw" type="password" placeholder="Vui lòng nhập mật khẩu" required/>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-25">
+                        <label for="psw2">Nhập lại mật khẩu</label>
+                    </div>
+                    <div class="col-75">
+                        <input id="psw2" type="password" placeholder="Vui lòng nhập mật khẩu" required/>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-25">
+                        <label for="level">Cấp độ thành viên</label>
+                    </div>
+                    <div class="col-75">
+                        <input type="radio" id="sil" name="level" value="Bạc" checked/>
+                            <label for="sil">Bạc</label>
+                        <input type="radio" id="gol" name="level" value="Vàng"/>
+                            <label for="gol">Vàng</label>
+                        <input type="radio" id="pl" name="level" value="Bạch Kim"/>
+                        <label for="pl">Bạch Kim</label>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-25">
+                        <label for="avt">Ảnh đại diện</label>
+                    </div>
+                    <div class="col-75">
+                        <input id="avt" type="file"/>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class=""><p>Thông qua việc tạo tài khoản, bạn dồng ý với
+                        <a href="">Điều khoản & Quyền riêng tư của chúng tôi</a>
+                    </p></div>
+                </div>
+                <div class="row">
+                    <input type="reset" value="Hủy">
+                    <input type="submit" value="Đăng ký">
+                </div>
+                    
+            </fieldset>
+        </form>
+    </main>
+    <footer>
+        <a href="https://www.facebook.com" target="_blank">Facebook</a>
+        <a href="https://www.x.com" target="_blank">Twitter</a>
+        <a href="https://www.pinterest.com" target="_blank">Pinterest</a>
+        <a href="#logo">Về Đầu Trang</a>
+    </footer>
+</body>
+</html>
