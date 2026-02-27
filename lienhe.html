@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="vi-vn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Liên Hệ</title>
+    <link
+      rel="shortcut icon"
+      type="image/vnd.microsoft.icon"
+      href="data/images/favicon.ico"
+    />
+    <style>
+      .form {
+        width: 50%;
+      }
+      .row:after {
+        content: "";
+        display: table;
+        clear: both;
+      }
+      .row {
+        font-weight: bold;
+        align-items: center;
+      }
+      .col-25 {
+        float: left;
+        width: 25%;
+      }
+      .col-75 {
+        float: right;
+        width: 75%;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <a href="trangchu.html">
+        <img src="data/images/logo.png" id="logo" />
+      </a>
+      <nav>
+        <a href="trangchu.html">Trang Chủ</a>
+        <a href="gioithieu.html">Giới Thiệu</a>
+        <a href="sanpham.t.html">Sản Phẩm</a>
+        <a href="tintuc.html">Tin Tức</a>
+        <a href="dangnhap.html">Đăng Nhập</a>
+        <a href="dangky.html">Đăng ký</a>
+        <a href="lienhe.html">Liên Hệ</a>
+      </nav>
+    </header>
+    <main>
+      <h1>Liên hệ</h1>
+      <img src="data/images/lienhe/check-in.png" alt="lienhe" />
+      <h1>Địa chỉ: 0123, Tòa Nhà ABC, TP.Cần Thơ</h1>
+      <p>
+        Nếu bạn có góp ý, xin vui lòng liên hệ bằng thư điện tử hoặc biểu mẫu
+        bên dưới.<br />
+        Xin cảm ơn.
+      </p>
+      <form
+        action=""
+        method="post"
+        enctype="application/x-www-form-urlencoded"
+        class="form"
+      >
+        <fieldset>
+          <legend>Góp ý</legend>
+          <div class="row">
+            <div class="col-25"><label for="fname">Họ Tên:</label></div>
+            <div class="col-75">
+              <input
+                id="fname"
+                type="text"
+                name="fullname"
+                placeholder="Vui lòng nhập họ tên của bạn"
+              />
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-25"><label for="email">Email:</label></div>
+            <div class="col-75">
+              <input
+                id="email"
+                type="text"
+                name="email"
+                placeholder="Vui lòng nhập địa chỉ email"
+              />
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-25"><label for="topic">Chủ đề:</label></div>
+            <div class="col-75">
+              <select id="topic" name="topic" size="1">
+                <option>Về Sản Phẩm/ Dịch Vụ</option>
+                <option>Về Ưu Đãi Thành Viên</option>
+                <option>Về Tin Tuyển Dụng</option>
+              </select>
+            </div>
+          </div>
+          <div class="row">
+            <label for="cont">Nội dung:</label>
+          </div>
+          <div class="row">
+            <textarea
+              id="cont"
+              rows="7"
+              cols="50"
+              placeholder="Nội dung cần liên hệ"
+            ></textarea>
+          </div>
+          <div class="row">
+            <input type="submit" value="Gửi" />
+          </div>
+        </fieldset>
+      </form>
+    </main>
+    <footer>
+      <a href="https://www.facebook.com" target="_blank">Facebook</a>
+      <a href="https://www.x.com" target="_blank">Twitter</a>
+      <a href="https://www.pinterest.com" target="_blank">Pinterest</a>
+      <a href="#logo">Về Đầu Trang</a>
+    </footer>
+  </body>
+</html>

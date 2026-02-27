@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="vi-vn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Đăng nhập</title>
+    <link
+      rel="shortcut icon"
+      type="image/vnd.microsoft.icon"
+      href="data/images/favicon.ico"
+    />
+    <style>
+       .form {
+        width: 50%;
+      }
+      .row:after {
+        content: "";
+        display: table;
+        clear: both;
+      }
+      .row {
+        font-weight: bold;
+        margin: auto;
+      }
+      .col-25 {
+        float: left;
+        width: 25%;
+      }
+      .col-75 {
+        float: right;
+        width: 75%;
+      }
+      .col-100 {
+        max-width: fit-content;
+        margin: auto;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <a href="trangchu.html">
+        <img src="data/images/logo.png" id="logo" width="50px" />
+      </a>
+      <nav>
+        <a href="trangchu.html">Trang Chủ</a>
+        <a href="gioithieu.html">Giới Thiệu</a>
+        <a href="sanpham.t.html">Sản Phẩm</a>
+        <a href="tintuc.html">Tin Tức</a>
+        <a href="dangnhap.html">Đăng Nhập</a>
+        <a href="dangky.html">Đăng ký</a>
+        <a href="lienhe.html">Liên Hệ</a>
+      </nav>
+    </header>
+    <main>
+      <form action="" method="post" enctype="multipart/form-data" class="form">
+        <fieldset>
+          <legend><b>ĐĂNG NHẬP</b></legend>
+          <div class="col-100">
+            <img
+              id="picture"
+              src="data/images/dangnhap/userlogin.png"
+              width="100px"
+            />
+          </div>
+          <div class="row">
+            <div class="col-25">
+              <label for="email"><b>Email</b></label>
+            </div>
+            <div class="col-75">
+              <input
+                id="email"
+                name="email"
+                type="text"
+                placeholder="Nhập email"
+                required
+              />
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-25">
+              <label for="psw"><b>Mật khẩu</b></label>
+            </div>
+            <div class="col-75">
+              <input
+                type="password"
+                name="psw"
+                id="psw"
+                placeholder="Nhập mật khẩu"
+                required
+              />
+            </div>
+          </div>
+          <div class="col-100">
+            <input type="reset" value="Hủy" />
+            <input type="submit" value="Đăng ký" />
+          </div>
+          <div class="col-100">
+            <b>Bạn quên <a href="">Mật khẩu?</a></b>
+            <input type="checkbox" name="remember" />Ghi nhớ cho lần đăng nhập
+            sau
+          </div>
+        </fieldset>
+      </form>
+    </main>
+    <footer>
+      <a href="https://www.facebook.com" target="_blank">Facebook</a>
+      <a href="https://www.x.com" target="_blank">Twitter</a>
+      <a href="https://www.pinterest.com" target="_blank">Pinterest</a>
+      <a href="#logo">Về Đầu Trang</a>
+    </footer>
+  </body>
+</html>
